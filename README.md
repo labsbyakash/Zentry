@@ -2,7 +2,7 @@
 
 This project is a clone of the Zentry website, created to practice and demonstrate skills in modern web development. The Zentry platform integrates player networks, AI, and blockchain technology to create a unified play economy that transforms real-life activities into a rewarding adventure.
 
-Check Out: [Click Here](https://zentry-shinobi.netlify.app/)
+Check Out/Vist: [Click Here](https://zentry-shinobi.netlify.app/)
 
 ## **What is Zentry?**
 Zentry is a platform that connects gaming, AI, and blockchain technology to create an immersive ecosystem. It comprises several components:
